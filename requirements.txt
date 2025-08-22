@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+TTS
+soundfile
+numpy
+imageio[ffmpeg]
+python-multipart
